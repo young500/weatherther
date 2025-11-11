@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나만의 날씨예보</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>☀️ 나만의 날씨예보</h1>
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="도시를 입력하세요 (예: Seoul)">
+      <button id="searchBtn">검색</button>
+    </div>
+    <div class="recent-container">
+      <h3>최근 검색</h3>
+      <div id="recentSearches" class="recent-searches"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="weather-row">
+      <section class="current-weather">
+        <img id="weatherIcon" src="" alt="날씨 아이콘">
+        <h2 id="cityName"></h2>
+        <p id="temp"></p>
+        <p id="description"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+        <button id="unitToggle">°C / °F</button>
+      </section>
+
+      <section class="outfit-box">
+        <h2>👕 오늘의 옷차림 추천</h2>
+        <p id="outfit"></p>
+      </section>
+    </div>
+
+    <section class="forecast">
+      <h3>🌤 3일 예보</h3>
+      <div id="forecastCards" class="cards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MyWeather | 이미지: <a href="https://unsplash.com" target="_blank">Unsplash</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

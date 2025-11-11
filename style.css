@@ -1,0 +1,105 @@
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  margin: 0;
+  color: #333;
+  background: linear-gradient(to top, #a8edea, #fed6e3);
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255,255,255,0.2);
+}
+
+.search-box input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.search-box button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+.search-box button:hover { background-color: #5548c8; }
+
+.recent-container {
+  margin-top: 10px;
+}
+
+.recent-searches button {
+  margin: 3px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+}
+
+.recent-searches button:hover { background-color: #357ABD; }
+
+.weather-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+.current-weather, .outfit-box {
+  background: rgba(255,255,255,0.9);
+  border-radius: 16px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#weatherIcon {
+  width: 100px;
+  height: 100px;
+}
+
+#unitToggle {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+#unitToggle:hover { background-color: #5548c8; }
+
+.forecast {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.9);
+  border-radius: 10px;
+  padding: 10px;
+  width: 120px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
